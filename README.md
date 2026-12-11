@@ -1,6 +1,6 @@
 # What Makes Tech Videos Succeed on YouTube?
 
-An end-to-end analysis of engagement on technical YouTube content: data mined from the
+An end-to-end analysis of engagement on technical YouTube content. It has been data mined from the
 YouTube Data API v3, a normalized SQLite database, SQL analysis verified in pandas, and an
 interactive dashboard.
 
@@ -12,11 +12,11 @@ interactive dashboard.
 
 | Question | Finding |
 |---|---|
-| Which topics earn the most engagement? | Machine Learning leads at 2.94%; Statistics trails at 1.89%. |
-| Which kind of video works best? | Career & Interview videos lead at 3.30%, ahead of Project / Build at 2.73%. |
+| Which genres or topics earn the most engagement? | Machine Learning leads at 2.94%; Statistics trails at 1.89%. |
+| Which kind of video style works best? | Career & Interview videos lead at 3.30%, ahead of Project / Build at 2.73%. |
 | Do Shorts or long-form videos engage more? | 10–20 minute videos engage best (2.71%); 3–10 minute videos least (1.81%). |
 | How do the leading creators compare? | 3Blue1Brown leads at 2.83% and adds chapters to 96% of its videos. |
-| Which videos make viewers say they learned something? | 38.6% of comments on tutorials mention learning, 1.9× the rate for uncategorized videos. |
+| Which videos are seen as the most educational? | 38.6% of comments on tutorials mention learning, 1.9× the rate for uncategorized videos. |
 
 Engagement rate = (likes + comments) ÷ views × 100.
 
